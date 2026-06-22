@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPK Diffusion Strategy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <aside class="rail">
+    <div class="brand"><span class="seed icon-sprout" aria-hidden="true"></span><div><b>SPK</b><small>Subhash Palekar Krushi</small></div></div>
+    <button class="nav active" data-panel="hero"><span class="nav-ico icon-home" aria-hidden="true"></span><span>Opening</span></button>
+    <button class="nav" data-panel="responsible"><span class="nav-ico icon-leaf" aria-hidden="true"></span><span>Responsible Innovation</span></button>
+    <button class="nav" data-panel="benefits"><span class="nav-ico icon-sprout" aria-hidden="true"></span><span>Benefits</span></button>
+    <button class="nav" data-panel="diffusion"><span class="nav-ico icon-network" aria-hidden="true"></span><span>Diffusion Engine</span></button>
+    <button class="nav" data-panel="resistance"><span class="nav-ico icon-shield" aria-hidden="true"></span><span>Resistance</span></button>
+    <button class="nav" data-panel="proposal"><span class="nav-ico icon-target" aria-hidden="true"></span><span>Proposal</span></button>
+    <button class="nav" data-panel="references"><span class="nav-ico icon-book" aria-hidden="true"></span><span>References</span></button>
+    <button class="nav" data-panel="ai-appendix"><span class="nav-ico icon-brain" aria-hidden="true"></span><span>AI Disclosure</span></button>
+  </aside>
+
+  <main>
+    <section id="hero" class="panel active phase2-hero">
+      <div class="hero-grid phase2-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-step">Brand consulting presentation for SPK founders</p>
+          <h1 class="hero-title hero-step">From farming method<br>to national movement.</h1>
+          <p class="lede hero-step">SPK has a strong sustainability story. The next challenge is not just awareness — it is reducing transition risk, strengthening trust, and integrating SPK into the agricultural value chain.</p>
+          <div class="metric-grid hero-step" aria-label="SPK adoption and opportunity metrics">
+            <div class="metric-card"><i class="icon-people"></i><span>Farmers practicing SPK</span><b class="counter" data-target="2.5" data-prefix="~" data-suffix="M">~0M</b></div>
+            <div class="metric-card"><i class="icon-people"></i><span>Addressable Indian farmers</span><b class="counter" data-target="100" data-suffix="M+">0M+</b></div>
+            <div class="metric-card"><i class="icon-sprout"></i><span>Land under SPK</span><b class="counter" data-target="1" data-prefix="&lt;" data-suffix="M ha">&lt;0M ha</b></div>
+            <div class="metric-card"><i class="icon-leaf"></i><span>Indian agricultural land</span><b class="counter" data-target="140" data-suffix="M ha">0M ha</b></div>
+            <div class="metric-card"><i class="icon-target"></i><span>Promotion history</span><b class="counter" data-target="15" data-suffix="+ yrs">0+ yrs</b></div>
+            <div class="metric-card"><i class="icon-book"></i><span>UN SDGs supported</span><b class="counter" data-target="5">0</b></div>
+          </div>
+        </div>
+        <div class="india-card phase2-map-card hero-step">
+          <div class="map-title">Adoption opportunity across India</div>
+          <div class="map-frame phase2-map-frame">
+            <img src="assets/india_adoption_map_rebuilt.png" class="india-raster" alt="High-fidelity India adoption opportunity map" />
+            <div class="map-pulse p1" title="Maharashtra"></div>
+            <div class="map-pulse p2" title="Central India"></div>
+            <div class="map-pulse p3" title="South India"></div>
+          </div>
+          <div class="map-meta">
+            <blockquote>“Nature, not against it.” <span>– Subhash Palekar</span></blockquote>
+            <div class="map-legend compact">
+              <span><i class="high"></i>High adoption</span>
+              <span><i class="growing"></i>Growing adoption</span>
+              <span><i class="emerging"></i>Emerging adoption</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="opening-infographic phase2-infographic hero-step">
+        <div class="pillar-system large-wheel" aria-label="SPK four pillars infographic">
+          <div class="pillar-core"><b>SPK</b><span>4 Pillars</span></div>
+          <div class="pillar-node node-bija"><i class="icon-sprout"></i><b>Bijamrita</b><span>Seed treatment</span></div>
+          <div class="pillar-node node-jeev"><i class="icon-network"></i><b>Jeevamrutha</b><span>Soil microbiology</span></div>
+          <div class="pillar-node node-acch"><i class="icon-leaf"></i><b>Acchadana</b><span>Mulch cover</span></div>
+          <div class="pillar-node node-waap"><i class="icon-target"></i><b>Waaphasa</b><span>Moisture balance</span></div>
+        </div>
+        <div class="info-copy phase2-info-copy">
+          <h3>What is SPK?</h3>
+          <p>A holistic, low-cost, chemical-free farming system that packages regenerative agriculture practices into a repeatable method for Indian farmers.</p>
+          <div class="pillar-mini-list illustrated">
+            <span><i class="icon-sprout"></i><b>Bijamrita</b>Seed treatment</span>
+            <span><i class="icon-network"></i><b>Jeevamrutha</b>Soil microbiology</span>
+            <span><i class="icon-leaf"></i><b>Acchadana</b>Mulch cover</span>
+            <span><i class="icon-target"></i><b>Waaphasa</b>Moisture balance</span>
+          </div>
+        </div>
+        <div class="sdg-row phase2-sdg-row" aria-label="UN Sustainable Development Goals supported by SPK">
+          <span>SDG 1<br><b>No Poverty</b></span>
+          <span>SDG 3<br><b>Good Health</b></span>
+          <span>SDG 12<br><b>Responsible Consumption</b></span>
+          <span>SDG 13<br><b>Climate Action</b></span>
+          <span>SDG 15<br><b>Life on Land</b></span>
+        </div>
+      </div>
+      <div class="notes hero-step">Opening note: frame the problem as diffusion through a socio-technical system, not merely farmer stubbornness.</div>
+    </section>
+
+    <section id="responsible" class="panel phase3-responsible">
+      <p class="eyebrow">Responsible innovation</p>
+      <h2>Creating value for farmers, society, and the environment.</h2>
+      <div class="responsible-grid">
+        <article class="responsible-card economic">
+          <div class="icon-wrap"><span class="card-ico icon-rupee"></span></div>
+          <span class="pillar-label">Economic</span>
+          <h3>Lower input dependence</h3>
+          <ul>
+            <li>Reduces fertilizer and pesticide purchases</li>
+            <li>Improves net farm income potential</li>
+            <li>Limits exposure to input-price volatility</li>
+            <li>Helps smallholders keep more value on-farm</li>
+          </ul>
+          <div class="proof-chip">100% reported lower expenses</div>
+        </article>
+        <article class="responsible-card environmental">
+          <div class="icon-wrap"><span class="card-ico icon-leaf"></span></div>
+          <span class="pillar-label">Environmental</span>
+          <h3>Regenerative agriculture</h3>
+          <ul>
+            <li>Improves soil fertility and microbial activity</li>
+            <li>Conserves water through healthier soil structure</li>
+            <li>Reduces chemical runoff and contamination</li>
+            <li>Supports biodiversity and climate resilience</li>
+          </ul>
+          <div class="proof-chip">Lower water demand shown in case data</div>
+        </article>
+        <article class="responsible-card social">
+          <div class="icon-wrap"><span class="card-ico icon-people"></span></div>
+          <span class="pillar-label">Social</span>
+          <h3>Healthier communities</h3>
+          <ul>
+            <li>Supports farmer livelihood and rural resilience</li>
+            <li>Reduces consumer exposure to chemical residues</li>
+            <li>Creates a more trusted food system</li>
+            <li>Connects sustainability to local knowledge</li>
+          </ul>
+          <div class="proof-chip">Benefits farmers, consumers, and communities</div>
+        </article>
+      </div>
+      <div class="ri-connector" aria-label="Responsible innovation combines economic, environmental, and social value">
+        <span>Economic value</span><i></i><strong>Responsible Innovation</strong><i></i><span>Environmental + social value</span>
+      </div>
+      <div class="sdg-strip phase3-sdg-strip">
+        <span><b>SDG 1</b>No Poverty</span>
+        <span><b>SDG 3</b>Good Health</span>
+        <span><b>SDG 12</b>Responsible Consumption</span>
+        <span><b>SDG 13</b>Climate Action</span>
+        <span><b>SDG 15</b>Life on Land</span>
+      </div>
+      <div class="callout">SPK qualifies as a responsible innovation because it creates economic, environmental, and social value while directly addressing the harms created by chemical-dependent agriculture.</div>
+      <div class="notes">Mention SDGs: no poverty, good health, responsible consumption, climate action, life on land.</div>
+    </section>
+
+    <section id="benefits" class="panel data-panel phase3-benefits">
+      <p class="eyebrow">Case evidence, redesigned</p>
+      <h2>The benefit story is measurable.</h2>
+      <div class="stakeholder-row">
+        <article class="mini-card"><span class="card-ico icon-rupee"></span><h3>Farmers</h3><p>Lower input costs, less chemical dependency, stronger net income potential, and reduced exposure to input price volatility.</p></article>
+        <article class="mini-card"><span class="card-ico icon-people"></span><h3>Consumers</h3><p>Healthier food systems with lower chemical exposure and stronger trust in naturally grown produce.</p></article>
+        <article class="mini-card"><span class="card-ico icon-leaf"></span><h3>Environment</h3><p>Improved soil fertility, lower water demand, reduced contamination, biodiversity support, and climate resilience.</p></article>
+      </div>
+      <div class="value-shift phase6-shift">
+        <div class="shift-lane chemical"><h3>Chemical farming</h3><span>Purchased inputs</span><i></i><span>Higher costs</span><i></i><span>Dependency</span></div>
+        <div class="shift-center">VS</div>
+        <div class="shift-lane spk"><h3>SPK</h3><span>Natural inputs</span><i></i><span>Lower costs</span><i></i><span>Resilience</span></div>
+      </div>
+
+      <div class="evidence-dashboard phase3-evidence-dashboard">
+        <article class="evidence-card impact-card wide">
+          <div class="chart-head"><b>Farmer-reported impact</b><span>Focus group responses from 142 SPK farmers</span></div>
+          <div class="impact-rows">
+            <div class="impact-row"><span>Yield increased</span><b>57%</b><i style="--w:57%"></i></div>
+            <div class="impact-row"><span>Expenses decreased</span><b>100%</b><i style="--w:100%"></i></div>
+            <div class="impact-row"><span>Net income increased</span><b>90%</b><i style="--w:90%"></i></div>
+            <div class="impact-row caution"><span>Manual labour increased</span><b>78%</b><i style="--w:78%"></i></div>
+            <div class="impact-row neutral"><span>Price stayed the same</span><b>87%</b><i style="--w:87%"></i></div>
+          </div>
+          <p class="chart-note"><b>Key takeaway:</b> The economic story is strong, but diffusion strategy must address labor burden and weak market premiums.</p>
+        </article>
+
+        <article class="evidence-card cost-card">
+          <div class="chart-head"><b>Cost of cultivation</b><span>INR '000 per acre, SPK/ZBNF vs non-SPK</span></div>
+          <div class="stacked-group">
+            <div class="stacked-row"><span>Maize Non</span><div class="stack"><em class="material" style="--w:18%"></em><em class="labour" style="--w:72%"></em><em class="tilling" style="--w:8%"></em><em class="electricity" style="--w:2%"></em></div><b>~19</b></div>
+            <div class="stacked-row"><span>Maize SPK</span><div class="stack"><em class="material" style="--w:11%"></em><em class="labour" style="--w:57%"></em><em class="tilling" style="--w:30%"></em><em class="electricity" style="--w:2%"></em></div><b>~14</b></div>
+            <div class="stacked-row"><span>Chilli Non</span><div class="stack"><em class="material" style="--w:21%"></em><em class="labour" style="--w:72%"></em><em class="tilling" style="--w:6%"></em><em class="electricity" style="--w:1%"></em></div><b>~43</b></div>
+            <div class="stacked-row"><span>Chilli SPK</span><div class="stack"><em class="material" style="--w:16%"></em><em class="labour" style="--w:77%"></em><em class="tilling" style="--w:6%"></em><em class="electricity" style="--w:1%"></em></div><b>~43</b></div>
+            <div class="stacked-row"><span>Paddy Non</span><div class="stack"><em class="material" style="--w:37%"></em><em class="labour" style="--w:48%"></em><em class="tilling" style="--w:14%"></em><em class="electricity" style="--w:1%"></em></div><b>~27</b></div>
+            <div class="stacked-row"><span>Paddy SPK</span><div class="stack"><em class="material" style="--w:17%"></em><em class="labour" style="--w:58%"></em><em class="tilling" style="--w:22%"></em><em class="electricity" style="--w:3%"></em></div><b>~24</b></div>
+          </div>
+          <div class="legend"><span class="material">Materials</span><span class="labour">Labour</span><span class="tilling">Tilling</span><span class="electricity">Electricity</span></div>
+          <p class="chart-note"><b>Key takeaway:</b> Materials fall, while labor becomes a more visible adoption constraint.</p>
+        </article>
+
+        <article class="evidence-card input-card">
+          <div class="chart-head"><b>Input-cost shift</b><span>Rice, maize, and groundnut: chemical vs natural inputs</span></div>
+          <div class="input-bars">
+            <div><span>Rice</span><i class="chem" style="--h:76%"></i><i class="nat" style="--h:12%"></i><small>Non → Complete SPK</small></div>
+            <div><span>Maize</span><i class="chem" style="--h:96%"></i><i class="nat" style="--h:8%"></i><small>Non → Complete SPK</small></div>
+            <div><span>Groundnut</span><i class="chem" style="--h:17%"></i><i class="nat" style="--h:11%"></i><small>Lower scale crop</small></div>
+          </div>
+          <p class="chart-note"><b>Key takeaway:</b> Complete SPK sharply reduces fertilizer and pesticide expenses in the case evidence.</p>
+        </article>
+
+        <article class="evidence-card water-card">
+          <div class="chart-head"><b>Water requirement</b><span>SPK/ZBNF uses less water per acre</span></div>
+          <div class="water-bars">
+            <div class="water-pair"><span>Theory</span><i class="spk" style="--h:42%"><b>SPK</b></i><i class="non" style="--h:65%"><b>Non</b></i></div>
+            <div class="water-pair"><span>Survey</span><i class="spk" style="--h:48%"><b>SPK</b></i><i class="non" style="--h:92%"><b>Non</b></i></div>
+          </div>
+          <p class="chart-note"><b>Key takeaway:</b> Lower water demand strengthens the environmental and climate-resilience case.</p>
+        </article>
+
+        <article class="evidence-card health-card">
+          <div class="chart-head"><b>Reported health impact</b><span>Post-ZBNF consumer/health benefit categories</span></div>
+          <div class="donut-wrap">
+            <div class="donut"></div>
+            <div class="donut-legend">
+              <span><i class="c1"></i>27% overall health</span><span><i class="c2"></i>20% less fever/illness</span><span><i class="c3"></i>20% other improvements</span><span><i class="c4"></i>17% nutrition</span><span><i class="c5"></i>9% digestion</span><span><i class="c6"></i>7% NCD stabilized</span>
+            </div>
+          </div>
+          <p class="chart-note"><b>Key takeaway:</b> Consumer health is part of SPK’s broader responsible-innovation value proposition.</p>
+        </article>
+      </div>
+      <div class="callout">Consulting takeaway: SPK’s benefit story is credible and multi-stakeholder, but the data also show exactly where diffusion strategy must improve: labor burden, market premiums, and transition-risk protection.</div>
+      <div class="notes">Figures redesigned from the case study: Table 1 and Figures 3–6.</div>
+    </section>
+
+    <section id="diffusion" class="panel phase3-diffusion">
+      <p class="eyebrow">Diffusion engine</p>
+      <h2>SPK spreads through people, proof, and trust.</h2>
+      <div class="channel-ribbon">
+        <div><span class="icon-people"></span><b>Shivar Feri</b><small>Peer learning</small></div>
+        <div><span class="icon-target"></span><b>Workshops</b><small>Hands-on training</small></div>
+        <div><span class="icon-network"></span><b>WhatsApp</b><small>Farmer groups</small></div>
+        <div><span class="icon-home"></span><b>YouTube</b><small>Video teaching</small></div>
+        <div><span class="icon-leaf"></span><b>Mobile App</b><small>Crop guidance</small></div>
+        <div><span class="icon-book"></span><b>Field Demos</b><small>Observable proof</small></div>
+      </div>
+      <div class="diffusion-journey" aria-label="SPK adoption journey">
+        <span>Training</span><i></i><span>Observation</span><i></i><span>Trial</span><i></i><span>Adoption</span><i></i><span>Advocacy</span>
+      </div>
+      <div class="rogers-stage phase6-rogers">
+        <div class="rogers-curve"></div>
+        <div class="adopter adopter-1"><b>Innovators</b><span>Experiment with SPK</span></div>
+        <div class="adopter adopter-2"><b>Early adopters</b><span>Demonstrate benefits</span></div>
+        <div class="adopter adopter-3"><b>Early majority</b><span>Need lower risk</span></div>
+        <div class="adopter adopter-4"><b>Late majority</b><span>Need institutional proof</span></div>
+        <div class="adopter adopter-5"><b>Laggards</b><span>Resist conversion</span></div>
+      </div>
+      <div class="diffusion-stats">
+        <div><b>15+ years</b><span>promotion and training</span></div>
+        <div><b>2.5M farmers</b><span>current adoption base</span></div>
+        <div><b>~2.5%</b><span>of Indian farmers</span></div>
+      </div>
+      <div class="callout warn">Awareness is growing, but diffusion remains constrained because conventional agriculture is still better supported by subsidies, insurance, procurement systems, and trusted institutions.</div>
+    </section>
+
+    <section id="resistance" class="panel phase4-resistance">
+      <p class="eyebrow">Consulting diagnosis</p>
+      <h2>If SPK works... why has adoption been slow?</h2>
+      <p class="section-lede">Our analysis suggests the primary obstacle is not the farming methodology itself. It is the perceived risk of transition inside an agricultural system still optimized for conventional chemical farming.</p>
+
+      <div class="transition-risk-hero">
+        <div class="risk-orbit knowledge"><span class="icon-brain"></span><b>Knowledge Gap</b><small>"I don't get it"</small></div>
+        <div class="risk-orbit risk"><span class="icon-shield"></span><b>Risk Gap</b><small>"I don't like it"</small></div>
+        <div class="risk-orbit trust"><span class="icon-home"></span><b>Trust Gap</b><small>"I don't trust it"</small></div>
+        <div class="risk-core"><b>Transition<br>Risk</b><span>The adoption bottleneck</span></div>
+        <svg class="risk-lines" viewBox="0 0 600 320" aria-hidden="true">
+          <path class="line-knowledge" d="M300 165 L75 82" />
+          <path class="line-risk" d="M300 165 L525 82" />
+          <path class="line-trust" d="M300 165 L300 318" />
+          <circle cx="300" cy="165" r="70" />
+        </svg>
+      </div>
+      <div class="bottleneck-strip"><span>Knowledge</span><i></i><span>Financial risk</span><i></i><span>Trust</span><strong>Transition Risk Bottleneck</strong></div>
+
+      <div class="resistance-diagnosis-grid">
+        <article class="diagnosis-card knowledge-card">
+          <div class="diagnosis-top"><span class="icon-brain"></span><div><b>“I don't get it”</b><small>Knowledge gap: farmers do not fully understand the method.</small></div></div>
+          <ul>
+            <li>Limited understanding of SPK principles and practices</li>
+            <li>Need for local, crop-specific guidance</li>
+            <li>Few side-by-side demonstrations in some regions</li>
+          </ul>
+          <div class="solution-chip">Primary response: education + demonstration farms</div>
+        </article>
+        <article class="diagnosis-card risk-card primary">
+          <div class="diagnosis-top"><span class="icon-shield"></span><div><b>“I don't like it”</b><small>Risk gap: farmers fear the consequences of switching.</small></div></div>
+          <ul>
+            <li>Yield uncertainty during the transition period</li>
+            <li>Labor concerns and learning-curve pressure</li>
+            <li>Financial exposure if a crop cycle fails</li>
+            <li>Market uncertainty if SPK produce earns no premium</li>
+          </ul>
+          <div class="solution-chip">Primary response: pilot plots + insurance + incentives</div>
+        </article>
+        <article class="diagnosis-card trust-card">
+          <div class="diagnosis-top"><span class="icon-home"></span><div><b>“I don't trust you”</b><small>Trust gap: farmers rely on institutions they already know.</small></div></div>
+          <ul>
+            <li>Government systems still favor conventional agriculture</li>
+            <li>Limited institutional backing for SPK specifically</li>
+            <li>Sri Lanka's failed organic transition increased skepticism</li>
+          </ul>
+          <div class="solution-chip">Primary response: government + university partnerships</div>
+        </article>
+      </div>
+
+      <div class="callout phase4-callout">Transition risk — not technical feasibility — is the primary barrier to widespread SPK adoption.</div>
+    </section>
+
+    <section id="proposal" class="panel phase4-proposal">
+      <p class="eyebrow">Strategic recommendations</p>
+      <h2>Accelerating diffusion by reducing transition risk.</h2>
+      <p class="section-lede">The proposal is not simply to promote SPK harder. It is to make adoption safer, more trusted, more visible, more rewarded, and more evidence-based.</p>
+
+      <div class="strategy-pillar-grid">
+        <article class="pillar-card" data-step="1">
+          <span class="pillar-icon icon-shield"></span>
+          <h3>Reduce Risk</h3>
+          <div class="pillar-block"><b>Problem</b><p>Farmers fear uncertainty during the transition.</p></div>
+          <div class="pillar-block"><b>Recommendation</b><p>Transition incentives, crop insurance, and low-interest financing.</p></div>
+          <div class="impact-chip">Impact: higher willingness to adopt</div>
+        </article>
+        <article class="pillar-card" data-step="2">
+          <span class="pillar-icon icon-home"></span>
+          <h3>Build Trust</h3>
+          <div class="pillar-block"><b>Problem</b><p>Farmers trust established government systems.</p></div>
+          <div class="pillar-block"><b>Recommendation</b><p>Extension services, university partnerships, and independent validation.</p></div>
+          <div class="impact-chip">Impact: improved credibility</div>
+        </article>
+        <article class="pillar-card" data-step="3">
+          <span class="pillar-icon icon-leaf"></span>
+          <h3>Increase Visibility</h3>
+          <div class="pillar-block"><b>Problem</b><p>Benefits are not always observable locally.</p></div>
+          <div class="pillar-block"><b>Recommendation</b><p>Regional demonstration farms, farmer ambassadors, and showcase days.</p></div>
+          <div class="impact-chip">Impact: reduced uncertainty</div>
+        </article>
+        <article class="pillar-card" data-step="4">
+          <span class="pillar-icon icon-rupee"></span>
+          <h3>Strengthen Markets</h3>
+          <div class="pillar-block"><b>Problem</b><p>SPK produce often receives no price premium.</p></div>
+          <div class="pillar-block"><b>Recommendation</b><p>Certification, premium branding, buyer partnerships, and consumer awareness.</p></div>
+          <div class="impact-chip">Impact: stronger farmer profitability</div>
+        </article>
+        <article class="pillar-card" data-step="5">
+          <span class="pillar-icon icon-book"></span>
+          <h3>Grow Evidence</h3>
+          <div class="pillar-block"><b>Problem</b><p>Scaling requires stronger long-term validation.</p></div>
+          <div class="pillar-block"><b>Recommendation</b><p>Multi-year crop trials, yield studies, soil-health tracking, and economic analysis.</p></div>
+          <div class="impact-chip">Impact: lower perceived risk</div>
+        </article>
+      </div>
+
+      <div class="phase4-roadmap phase6-timeline">
+        <div><b>Today</b><span>Clarify message</span></div>
+        <i></i>
+        <div><b>Pilot Programs</b><span>Protect early adopters</span></div>
+        <i></i>
+        <div><b>Regional Adoption</b><span>Show local proof</span></div>
+        <i></i>
+        <div><b>Statewide Expansion</b><span>Institutionalize support</span></div>
+        <i></i>
+        <div><b>National Movement</b><span>Scale through the value chain</span></div>
+      </div>
+
+      <div class="final-recommendation">
+        <span class="icon-target"></span>
+        <div>
+          <h3>Final Recommendation</h3>
+          <p>Position SPK not simply as an alternative farming method, but as India's flagship implementation of regenerative agriculture integrated into the broader agricultural value chain.</p>
+          <div class="value-chain-tags"><span>Government</span><span>Universities</span><span>Extension Services</span><span>Insurance</span><span>Certification</span><span>Markets</span><span>Consumers</span></div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section id="references" class="panel references-panel phase5-references">
+      <p class="eyebrow">References</p>
+      <h2>Supporting research & frameworks</h2>
+      <p class="section-lede">The analysis draws from the case study, innovation-diffusion theory, change-management literature, and sustainability frameworks used throughout the presentation.</p>
+
+      <div class="reference-showcase">
+        <article class="reference-card reference-featured">
+          <div class="reference-icon icon-book"></div>
+          <div>
+            <span class="ref-category">Case Study</span>
+            <p class="apa-entry">Hiremath, R., Mahajan, Y., Sanjeev, M., Sharma, V., & Kapse, M. (2025). <i>Diffusing responsible innovation: Seeding sustainability through Subhash Palekar Krushi (SPK)</i>. Sage Business Cases. <a href="https://doi.org/10.4135/9781071980286" target="_blank" rel="noopener">https://doi.org/10.4135/9781071980286</a></p>
+            <p class="ref-use">Primary source for SPK background, case data, adoption barriers, benefits, and policy context.</p>
+          </div>
+        </article>
+
+        <article class="reference-card">
+          <div class="reference-icon icon-network"></div>
+          <span class="ref-category">Innovation Theory</span>
+          <p class="apa-entry">Rogers, E. M. (2003). <i>Diffusion of innovations</i> (5th ed.). Free Press.</p>
+          <p class="ref-use">Supports the diffusion-engine page, including adoption stages, communication channels, observability, and trialability.</p>
+        </article>
+
+        <article class="reference-card">
+          <div class="reference-icon icon-brain"></div>
+          <span class="ref-category">Change Management</span>
+          <p class="apa-entry">Szamosi, L. T., & Duxbury, L. (2006). Development of a model of resistance to change: What does the literature tell us? <i>The International Journal of Knowledge, Culture and Change Management: Annual Review, 5</i>(1), 21–30. <a href="https://doi.org/10.18848/1447-9524/cgp/v05i01/49441" target="_blank" rel="noopener">https://doi.org/10.18848/1447-9524/CGP/v05i01/49441</a></p>
+          <p class="ref-use">Supports the resistance diagnosis and the broader discussion of why beneficial change still faces adoption barriers.</p>
+        </article>
+
+        <article class="reference-card">
+          <div class="reference-icon icon-shield"></div>
+          <span class="ref-category">Resistance Model</span>
+          <p class="apa-entry">Umbrex. (2026, June 19). <i>Maurer Three Levels of Resistance Model | Change Management</i>. Independent Management Consultants. <a href="https://umbrex.com/resources/frameworks/organization-frameworks/maurer-three-levels-of-resistance-model/" target="_blank" rel="noopener">https://umbrex.com/resources/frameworks/organization-frameworks/maurer-three-levels-of-resistance-model/</a></p>
+          <p class="ref-use">Supports the Knowledge Gap, Risk Gap, and Trust Gap framing used on the Resistance page.</p>
+        </article>
+
+        <article class="reference-card">
+          <div class="reference-icon icon-leaf"></div>
+          <span class="ref-category">Sustainability</span>
+          <p class="apa-entry">United Nations. (n.d.). <i>Sustainable Development Goals</i>. <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener">https://sdgs.un.org/goals</a></p>
+          <p class="ref-use">Supports the responsible-innovation framing and the discussion of SPK's relationship to poverty, health, climate, production, and land stewardship goals.</p>
+        </article>
+      </div>
+
+      <div class="phase5-bottom-note">
+        <span class="icon-target"></span>
+        <p>References are grouped by how they support the consulting narrative: case evidence, innovation diffusion, resistance to change, and sustainability impact.</p>
+      </div>
+    </section>
+
+    <section id="ai-appendix" class="panel phase5-ai">
+      <p class="eyebrow">AI Disclosure</p>
+      <h2>Use of Artificial Intelligence in Project Development</h2>
+      <p class="section-lede">Artificial intelligence was used as a creative production and presentation-development tool. It supported the website experience, visual direction, and presentation polish; the team retained responsibility for analysis, recommendations, and final decisions.</p>
+
+      <div class="ai-disclosure-hero">
+        <article class="ai-disclosure-card">
+          <span class="ai-icon icon-home"></span>
+          <h3>Website Development</h3>
+          <p>Interactive website architecture, user interface concepts, HTML/CSS/JavaScript implementation support, navigation behavior, animations, and responsive layout refinement.</p>
+        </article>
+        <article class="ai-disclosure-card">
+          <span class="ai-icon icon-leaf"></span>
+          <h3>Graphic Design</h3>
+          <p>Visual concept generation, farming-themed artwork direction, infographic styling, icon selection, page composition, and cohesive presentation aesthetics.</p>
+        </article>
+        <article class="ai-disclosure-card">
+          <span class="ai-icon icon-target"></span>
+          <h3>Presentation Development</h3>
+          <p>Presentation flow, page organization, content formatting, speaker-facing polish, copy editing, proofreading, and delivery refinement.</p>
+        </article>
+        <article class="ai-disclosure-card ai-audio-card">
+          <span class="ai-icon ai-music-icon">♪</span>
+          <h3>AI-Generated Music</h3>
+          <p>Background music was AI generated and integrated into the website as a looping presentation soundtrack to support atmosphere, pacing, and immersion.</p>
+        </article>
+      </div>
+
+      <div class="ai-workflow" aria-label="AI and human contribution workflow">
+        <div><b>AI Assisted</b><span>Website</span><span>Graphics</span><span>Music</span><span>Presentation polish</span></div>
+        <i></i>
+        <div><b>Human Team</b><span>Analysis</span><span>Recommendations</span><span>Final approval</span></div>
+      </div>
+
+      <div class="human-responsibility-panel">
+        <div class="human-icon icon-people"></div>
+        <div>
+          <span class="ref-category">Project Team Responsibilities</span>
+          <h3>Human judgment remained central.</h3>
+          <div class="human-checks">
+            <span>Case interpretation</span>
+            <span>Responsible innovation evaluation</span>
+            <span>Diffusion analysis</span>
+            <span>Adoption-barrier diagnosis</span>
+            <span>Strategic recommendations</span>
+            <span>Final review and approval</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase5-bottom-note ai-final-note">
+        <span class="icon-shield"></span>
+        <p>AI assisted with production, design, presentation refinement, and generation of the background music. Analytical conclusions, strategic recommendations, and final project decisions represent the independent judgment of the project team.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <audio id="backgroundMusic" src="assets/audio/harvest-loop.mp3" loop preload="auto" playsinline></audio>
+
+  <div id="presentationIntro" class="presentation-intro" role="dialog" aria-modal="true" aria-labelledby="presentationIntroTitle">
+    <div class="presentation-intro-card">
+      <p class="intro-kicker">Guided presentation ready</p>
+      <h2 id="presentationIntroTitle">Sit back, relax, and enjoy the briefing.</h2>
+      <p>This experience includes guided narration, a continuous looping soundtrack, and automatic page transitions. You can turn guided presentation off at any time and navigate freely.</p>
+      <button id="beginPresentation" class="begin-presentation" type="button">
+        <span aria-hidden="true">▶</span>
+        Begin Presentation
+      </button>
+      <small>Audio requires one click to start in modern browsers.</small>
+    </div>
+  </div>
+
+  <div class="audio-controls" aria-label="Presentation audio controls">
+    <button id="musicToggle" class="audio-control music-toggle" type="button" aria-label="Pause background music" title="Pause background music">
+      <span class="control-icon music-icon" aria-hidden="true">♪</span>
+      <span class="control-state music-state">Music</span>
+    </button>
+    <button id="narrationToggle" class="audio-control narration-toggle" type="button" aria-label="Pause narration" title="Pause narration">
+      <span class="control-icon" aria-hidden="true">🎙</span>
+      <span class="control-state narration-state">Narration</span>
+    </button>
+    <button id="autoModeToggle" class="audio-control auto-mode-toggle" type="button" aria-label="Toggle guided presentation" title="Toggle guided presentation">
+      <span class="control-icon" aria-hidden="true">▶</span>
+      <span class="control-state auto-state">Guided on</span>
+    </button>
+  </div>
+
+  <div class="footer"><span id="progress">1 / 8</span><span>SPK Diffusion Strategy</span></div>
+  <script src="script.js"></script>
+</body>
+</html>
